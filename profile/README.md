@@ -1,58 +1,31 @@
-<p align="center">
-  <a href="https://www.fairymc.cn/">
-    <img src="https://raw.githubusercontent.com/FairyMCDev/.github/main/assets/fairylands-hero.svg" width="100%" alt="Fairylands 仙境社区 · 方块之间，皆是仙境。" />
-  </a>
-</p>
+<a href="https://www.fairymc.cn/"><img src="https://raw.githubusercontent.com/FairyMCDev/.github/main/assets/fairylands-hero.svg" width="100%" alt="Fairylands 仙境社区官网，月光下的浮岛城堡" /></a>
 
-<p align="center">
-  <b>欢迎来到 Fairylands 仙境社区的开发空间。</b><br />
-  从游戏里的一次相遇，到代码里的一点巧思，我们一起把仙境变得更好。
-</p>
+**FairyMCDev** 是 [仙境社区](https://www.fairymc.cn/) 的开发团队，负责服务器插件、客户端和社区网站。
 
-<p align="center">
-  <a href="https://www.fairymc.cn/"><img src="https://img.shields.io/badge/探索仙境-fairymc.cn-348BFA?style=for-the-badge&amp;labelColor=14181F" alt="探索仙境官网" /></a>
-  &nbsp;
-  <a href="https://github.com/orgs/FairyMCDev/repositories"><img src="https://img.shields.io/badge/发现项目-Repositories-74C7D4?style=for-the-badge&amp;labelColor=14181F" alt="浏览 FairyMCDev 仓库" /></a>
-</p>
+## <picture><img src="https://raw.githubusercontent.com/FairyMCDev/.github/main/assets/block.svg" width="24" height="24" alt="" align="absmiddle" /></picture> 加入仙境
 
-<br />
+打开 **Minecraft Java 版**，选择「多人游戏」→「添加服务器」，填入下方地址。
 
-## 在仙境，开启属于你的一局
+```
+fairymc.cn
+```
 
-打几场起床，来一局空岛，或者找个地方慢慢盖房子。玩法不同，相遇的快乐一样。
+**[下载客户端](https://www.fairymc.cn/downloads)** · [入服指南](https://www.fairymc.cn/wiki/入服指南) · [更新公告](https://www.fairymc.cn/announcements)
 
-| 起床战争 · Bed Wars | 空岛战争 · Sky Wars | 生存世界 · Survival |
-| :--- | :--- | :--- |
-| 收集资源、守护床铺，与队友一起进攻和防守。 | 从一座小岛出发，搜集装备，搭桥迎战，留到最后。 | 挖矿、建家、研究红石，把脑海里的世界一块块搭出来。 |
+- 去 [全服聊天室](https://www.fairymc.cn/chat) 找队友，约一局起床战争或空岛战争。
+- 在 [排行榜](https://www.fairymc.cn/ranking) 查战绩，到 [玩家论坛](https://www.fairymc.cn/forum) 分享打法和建筑作品。
+- [仙境百科](https://www.fairymc.cn/wiki) 收录了 [家园攻略](https://www.fairymc.cn/wiki/家园) 和生存指南，登录后也可以写自己的教程。
 
-<br />
+## <picture><img src="https://raw.githubusercontent.com/FairyMCDev/.github/main/assets/terminal.svg" width="24" height="24" alt="" align="absmiddle" /></picture> 公开项目
 
-## 游戏之外，也有你的同伴
+**[FairyClient](https://github.com/FairyMCDev/FairyClient-Releases/releases)**　Windows 客户端的更新记录和完整安装包，可选 Fabric 或 NeoForge。
 
-**组队与闲聊** — 在官网的全服聊天室找队友、聊日常，也可以创建自己的群组。<br />
-**记录与分享** — 在玩家论坛分享作品和经历，在仙境百科查攻略、补充自己的发现。<br />
-**公平与守护** — 举报、申诉与违规公示均可从官网进入，让每一场对局都有认真对待它的人。
+**[FairyLobbyParkour](https://github.com/FairyMCDev/FairyLobbyParkour)**　大厅跑酷插件源码。踩下压力板起跑，沿途记录分段用时，还能查看个人最佳成绩和月榜。
 
-<p><a href="https://www.fairymc.cn/">前往官网，找到你的下一站 ↗</a></p>
+欢迎向 [项目仓库](https://github.com/orgs/FairyMCDev/repositories) 提交 Pull&nbsp;Request。反馈跑酷插件问题时，请在 [Issues](https://github.com/FairyMCDev/FairyLobbyParkour/issues) 中附上复现步骤。
 
-<br />
+## <picture><img src="https://raw.githubusercontent.com/FairyMCDev/.github/main/assets/envelope.svg" width="24" height="24" alt="" align="absmiddle" /></picture> 玩家反馈
 
-## 让下一次冒险更好一点
+[反馈游戏或客户端问题](https://www.fairymc.cn/feedback) 时，请写明游戏版本、所在子服和发生时间。请勿在公开讨论中发布密码或完整日志。
 
-这里是 **FairyMCDev**。我们用代码连接游戏与社区，也欢迎你参与其中。
-
-- **发现问题？** 到对应项目的 Issues 留下复现步骤、运行环境与必要日志。
-- **有个好点子？** 在对应项目提出建议，聊聊它能为玩家带来什么。
-- **想动手实现？** 先阅读项目说明与贡献要求，再提交你的 Pull Request。
-
-每一次修复、每一条建议、每一份分享，都能成为仙境的一部分。
-
-<br />
-
----
-
-<p align="center">
-  <sub>FAIRYLANDS · 仙境社区</sub><br />
-  <sub>在方块世界相遇，在创造中同行。</sub><br /><br />
-  <a href="https://www.fairymc.cn/">官方网站</a> · <a href="https://github.com/orgs/FairyMCDev/repositories">项目仓库</a>
-</p>
+[作弊举报](https://www.fairymc.cn/reports) · [处罚申诉](https://www.fairymc.cn/appeal) · [违规公示](https://www.fairymc.cn/violations)
